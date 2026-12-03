@@ -1,0 +1,319 @@
+Benchmark,Series,Model,Window,Config,ValRMSE
+Case1,USD/BDT,XGBoost,50,"{""max_depth"": 4}",1.0029496114195116
+Case1,USD/BDT,XGBoost,50,"{""max_depth"": 3}",1.0017282036297266
+Case1,USD/BDT,XGBoost,50,"{""max_depth"": 6}",1.003360466936296
+Case1,USD/BDT,ANN,50,"{""hidden"": [64, 32]}",1.2453435968036017
+Case1,USD/BDT,ANN,50,"{""hidden"": [32, 16]}",1.2370959809990822
+Case1,USD/BDT,ANN,50,"{""hidden"": [128, 64]}",1.3250496065725825
+Case1,USD/BDT,KAN,50,"{""hidden"": [16]}",1.0117665435953351
+Case1,USD/BDT,KAN,50,"{""hidden"": [8]}",1.0120863936655915
+Case1,USD/BDT,KAN,50,"{""hidden"": [32]}",1.009115386447661
+Case1,USD/BDT,Mamba-2,50,"{""d_model"": 32}",0.9960819706112933
+Case1,USD/BDT,Mamba-2,50,"{""d_model"": 16}",0.9969494861969816
+Case1,USD/BDT,Mamba-2,50,"{""d_model"": 64}",1.006429141875763
+Case1,USD/BDT,Mamba-2+KAN,50,"{""scales"": [5, 10, 20]}",0.99904045612723
+Case1,USD/BDT,Mamba-2+KAN,50,"{""scales"": [1]}",0.9953884913427723
+Case2,IDR/USD,XGBoost,60,"{""max_depth"": 4}",48.89301910802104
+Case2,IDR/USD,XGBoost,60,"{""max_depth"": 3}",48.810597404011084
+Case2,IDR/USD,XGBoost,60,"{""max_depth"": 6}",48.6916660910848
+Case2,IDR/USD,ANN,60,"{""hidden"": [64, 32]}",49.193585667617796
+Case2,IDR/USD,ANN,60,"{""hidden"": [32, 16]}",49.490279090405444
+Case2,IDR/USD,ANN,60,"{""hidden"": [128, 64]}",49.238994328038586
+Case2,IDR/USD,KAN,60,"{""hidden"": [16]}",48.985658965425614
+Case2,IDR/USD,KAN,60,"{""hidden"": [8]}",49.002633432630454
+Case2,IDR/USD,KAN,60,"{""hidden"": [32]}",48.856409265109875
+Case2,IDR/USD,Mamba-2,60,"{""d_model"": 32}",48.745510210718805
+Case2,IDR/USD,Mamba-2,60,"{""d_model"": 16}",48.96592692445227
+Case2,IDR/USD,Mamba-2,60,"{""d_model"": 64}",47.90050514145449
+Case2,IDR/USD,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",48.565498985638584
+Case2,IDR/USD,Mamba-2+KAN,60,"{""scales"": [1]}",47.82117159063444
+Case3,USD,XGBoost,10,"{""max_depth"": 4}",0.0005413746546824781
+Case3,USD,XGBoost,20,"{""max_depth"": 4}",0.0005407812798155062
+Case3,USD,XGBoost,30,"{""max_depth"": 4}",0.0005434554492264617
+Case3,USD,XGBoost,60,"{""max_depth"": 4}",0.0005399730126251857
+Case3,USD,XGBoost,60,"{""max_depth"": 3}",0.0005404302677529515
+Case3,USD,XGBoost,60,"{""max_depth"": 6}",0.0005416501252914806
+Case3,USD,ANN,10,"{""hidden"": [64, 32]}",0.0005434945396203382
+Case3,USD,ANN,20,"{""hidden"": [64, 32]}",0.0005437574858429711
+Case3,USD,ANN,30,"{""hidden"": [64, 32]}",0.0005440014686743972
+Case3,USD,ANN,60,"{""hidden"": [64, 32]}",0.0005434120985053036
+Case3,USD,ANN,60,"{""hidden"": [32, 16]}",0.0005481878217083941
+Case3,USD,ANN,60,"{""hidden"": [128, 64]}",0.0005466523684759069
+Case3,USD,KAN,10,"{""hidden"": [16]}",0.0005434803948654349
+Case3,USD,KAN,20,"{""hidden"": [16]}",0.0005406741263499241
+Case3,USD,KAN,30,"{""hidden"": [16]}",0.0005451000754037857
+Case3,USD,KAN,60,"{""hidden"": [16]}",0.0005432909504881387
+Case3,USD,KAN,20,"{""hidden"": [8]}",0.0005405538645548321
+Case3,USD,KAN,20,"{""hidden"": [32]}",0.0005384043914374286
+Case3,USD,Mamba-2,10,"{""d_model"": 32}",0.0005467866902261404
+Case3,USD,Mamba-2,20,"{""d_model"": 32}",0.0005466052980221034
+Case3,USD,Mamba-2,30,"{""d_model"": 32}",0.0005430579703607854
+Case3,USD,Mamba-2,60,"{""d_model"": 32}",0.0005443680124803982
+Case3,USD,Mamba-2,30,"{""d_model"": 16}",0.0005487851821793087
+Case3,USD,Mamba-2,30,"{""d_model"": 64}",0.0005485942325689645
+Case3,USD,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",0.0005445980424868802
+Case3,USD,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",0.0005343280476263071
+Case3,USD,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",0.0005356744175721468
+Case3,USD,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",0.0005413178548007491
+Case3,USD,Mamba-2+KAN,20,"{""scales"": [1]}",0.000546330413275785
+Case3,EUR,XGBoost,10,"{""max_depth"": 4}",0.0006578560552476126
+Case3,EUR,XGBoost,20,"{""max_depth"": 4}",0.0006576829535768632
+Case3,EUR,XGBoost,30,"{""max_depth"": 4}",0.0006579160889425359
+Case3,EUR,XGBoost,60,"{""max_depth"": 4}",0.000657566906401752
+Case3,EUR,XGBoost,60,"{""max_depth"": 3}",0.000658408869659226
+Case3,EUR,XGBoost,60,"{""max_depth"": 6}",0.0006576189341321669
+Case3,EUR,ANN,10,"{""hidden"": [64, 32]}",0.0006573245569156441
+Case3,EUR,ANN,20,"{""hidden"": [64, 32]}",0.0006582803115872254
+Case3,EUR,ANN,30,"{""hidden"": [64, 32]}",0.0006581158168597288
+Case3,EUR,ANN,60,"{""hidden"": [64, 32]}",0.000659075070720691
+Case3,EUR,ANN,10,"{""hidden"": [32, 16]}",0.0006585361077591153
+Case3,EUR,ANN,10,"{""hidden"": [128, 64]}",0.0006576443743432487
+Case3,EUR,KAN,10,"{""hidden"": [16]}",0.0006591972600106705
+Case3,EUR,KAN,20,"{""hidden"": [16]}",0.0006582116374351627
+Case3,EUR,KAN,30,"{""hidden"": [16]}",0.00065889404520223
+Case3,EUR,KAN,60,"{""hidden"": [16]}",0.0006586340112554388
+Case3,EUR,KAN,20,"{""hidden"": [8]}",0.0006585564606899753
+Case3,EUR,KAN,20,"{""hidden"": [32]}",0.0006610140341245361
+Case3,EUR,Mamba-2,10,"{""d_model"": 32}",0.0006597830745635708
+Case3,EUR,Mamba-2,20,"{""d_model"": 32}",0.0006601271309509445
+Case3,EUR,Mamba-2,30,"{""d_model"": 32}",0.0006584359397876484
+Case3,EUR,Mamba-2,60,"{""d_model"": 32}",0.0006618084880487984
+Case3,EUR,Mamba-2,30,"{""d_model"": 16}",0.0006640377315516323
+Case3,EUR,Mamba-2,30,"{""d_model"": 64}",0.0006580109756123548
+Case3,EUR,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",0.0006549199730071765
+Case3,EUR,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",0.0006575137702176198
+Case3,EUR,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",0.0006573287845140219
+Case3,EUR,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",0.0006593488383153986
+Case3,EUR,Mamba-2+KAN,10,"{""scales"": [1]}",0.0006580293167026465
+Case3,JPY,XGBoost,10,"{""max_depth"": 4}",0.1001697036202141
+Case3,JPY,XGBoost,20,"{""max_depth"": 4}",0.10053593256315388
+Case3,JPY,XGBoost,30,"{""max_depth"": 4}",0.10039306063884626
+Case3,JPY,XGBoost,60,"{""max_depth"": 4}",0.10018100406635305
+Case3,JPY,XGBoost,10,"{""max_depth"": 3}",0.10032361156605821
+Case3,JPY,XGBoost,10,"{""max_depth"": 6}",0.10012782256228807
+Case3,JPY,ANN,10,"{""hidden"": [64, 32]}",0.10066872788431537
+Case3,JPY,ANN,20,"{""hidden"": [64, 32]}",0.10038809060506358
+Case3,JPY,ANN,30,"{""hidden"": [64, 32]}",0.10042360867204446
+Case3,JPY,ANN,60,"{""hidden"": [64, 32]}",0.10092302297271262
+Case3,JPY,ANN,20,"{""hidden"": [32, 16]}",0.10050680812255797
+Case3,JPY,ANN,20,"{""hidden"": [128, 64]}",0.10087182512354217
+Case3,JPY,KAN,10,"{""hidden"": [16]}",0.1008523144619303
+Case3,JPY,KAN,20,"{""hidden"": [16]}",0.10058211356740707
+Case3,JPY,KAN,30,"{""hidden"": [16]}",0.10049780453266856
+Case3,JPY,KAN,60,"{""hidden"": [16]}",0.10077957525080082
+Case3,JPY,KAN,30,"{""hidden"": [8]}",0.10072964137545053
+Case3,JPY,KAN,30,"{""hidden"": [32]}",0.10050827768077764
+Case3,JPY,Mamba-2,10,"{""d_model"": 32}",0.09980160643890688
+Case3,JPY,Mamba-2,20,"{""d_model"": 32}",0.09866314718650315
+Case3,JPY,Mamba-2,30,"{""d_model"": 32}",0.09981010496361856
+Case3,JPY,Mamba-2,60,"{""d_model"": 32}",0.10050911600567454
+Case3,JPY,Mamba-2,20,"{""d_model"": 16}",0.100489826877088
+Case3,JPY,Mamba-2,20,"{""d_model"": 64}",0.1003517461240004
+Case3,JPY,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",0.10033653077403858
+Case3,JPY,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",0.10033978906442895
+Case3,JPY,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",0.10038642099251308
+Case3,JPY,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",0.10053856651932729
+Case3,JPY,Mamba-2+KAN,10,"{""scales"": [1]}",0.10051988638211234
+Case3,THB,XGBoost,10,"{""max_depth"": 4}",0.020203500216639424
+Case3,THB,XGBoost,20,"{""max_depth"": 4}",0.02021404343057067
+Case3,THB,XGBoost,30,"{""max_depth"": 4}",0.020210906845592635
+Case3,THB,XGBoost,60,"{""max_depth"": 4}",0.02021005112185738
+Case3,THB,XGBoost,10,"{""max_depth"": 3}",0.020209062572201345
+Case3,THB,XGBoost,10,"{""max_depth"": 6}",0.020190699048998846
+Case3,THB,ANN,10,"{""hidden"": [64, 32]}",0.02016186009316458
+Case3,THB,ANN,20,"{""hidden"": [64, 32]}",0.020207180119624153
+Case3,THB,ANN,30,"{""hidden"": [64, 32]}",0.02016678321532672
+Case3,THB,ANN,60,"{""hidden"": [64, 32]}",0.020221794537120922
+Case3,THB,ANN,10,"{""hidden"": [32, 16]}",0.020160194130292873
+Case3,THB,ANN,10,"{""hidden"": [128, 64]}",0.02015479620562413
+Case3,THB,KAN,10,"{""hidden"": [16]}",0.020144081133206433
+Case3,THB,KAN,20,"{""hidden"": [16]}",0.020262426057957243
+Case3,THB,KAN,30,"{""hidden"": [16]}",0.020255156977163763
+Case3,THB,KAN,60,"{""hidden"": [16]}",0.020199875216838605
+Case3,THB,KAN,10,"{""hidden"": [8]}",0.02014995869220439
+Case3,THB,KAN,10,"{""hidden"": [32]}",0.02016505349454531
+Case3,THB,Mamba-2,10,"{""d_model"": 32}",0.0202027748936612
+Case3,THB,Mamba-2,20,"{""d_model"": 32}",0.020214423436745264
+Case3,THB,Mamba-2,30,"{""d_model"": 32}",0.020199617856688827
+Case3,THB,Mamba-2,60,"{""d_model"": 32}",0.020186711025672783
+Case3,THB,Mamba-2,60,"{""d_model"": 16}",0.020234340332738725
+Case3,THB,Mamba-2,60,"{""d_model"": 64}",0.020206858189277158
+Case3,THB,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",0.020172864189647213
+Case3,THB,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",0.020154011121898765
+Case3,THB,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",0.020188351730264637
+Case3,THB,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",0.020122204213986895
+Case3,THB,Mamba-2+KAN,60,"{""scales"": [1]}",0.02015959247691219
+Case4,USD,XGBoost,10,"{""max_depth"": 4}",9.579869711085028
+Case4,USD,XGBoost,20,"{""max_depth"": 4}",9.716418750990035
+Case4,USD,XGBoost,30,"{""max_depth"": 4}",9.677927322650653
+Case4,USD,XGBoost,60,"{""max_depth"": 4}",9.849279460455083
+Case4,USD,XGBoost,10,"{""max_depth"": 3}",9.665227004811273
+Case4,USD,XGBoost,10,"{""max_depth"": 6}",9.56459194682488
+Case4,USD,ANN,10,"{""hidden"": [64, 32]}",9.068294556874967
+Case4,USD,ANN,20,"{""hidden"": [64, 32]}",9.453219967613904
+Case4,USD,ANN,30,"{""hidden"": [64, 32]}",9.874747850393653
+Case4,USD,ANN,60,"{""hidden"": [64, 32]}",10.708613318497612
+Case4,USD,ANN,10,"{""hidden"": [32, 16]}",9.52462792843274
+Case4,USD,ANN,10,"{""hidden"": [128, 64]}",9.29069649524445
+Case4,USD,KAN,10,"{""hidden"": [16]}",8.943595424518046
+Case4,USD,KAN,20,"{""hidden"": [16]}",9.621426130717401
+Case4,USD,KAN,30,"{""hidden"": [16]}",9.410495832198558
+Case4,USD,KAN,60,"{""hidden"": [16]}",10.522890490639407
+Case4,USD,KAN,10,"{""hidden"": [8]}",9.08073867724491
+Case4,USD,KAN,10,"{""hidden"": [32]}",9.063469441611579
+Case4,USD,Mamba-2,10,"{""d_model"": 32}",8.466574115250154
+Case4,USD,Mamba-2,20,"{""d_model"": 32}",8.285021896198856
+Case4,USD,Mamba-2,30,"{""d_model"": 32}",8.49391273879059
+Case4,USD,Mamba-2,60,"{""d_model"": 32}",8.235506768277281
+Case4,USD,Mamba-2,60,"{""d_model"": 16}",9.459104464427725
+Case4,USD,Mamba-2,60,"{""d_model"": 64}",8.267646699495081
+Case4,USD,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",11.885435398262079
+Case4,USD,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",12.048752338066345
+Case4,USD,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",11.578928571637263
+Case4,USD,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",11.706040038495894
+Case4,USD,Mamba-2+KAN,30,"{""scales"": [1]}",9.185843840793554
+Case4,JPY,XGBoost,10,"{""max_depth"": 4}",0.19881894966021071
+Case4,JPY,XGBoost,20,"{""max_depth"": 4}",0.19902760907643066
+Case4,JPY,XGBoost,30,"{""max_depth"": 4}",0.19965887253470413
+Case4,JPY,XGBoost,60,"{""max_depth"": 4}",0.20023969995324978
+Case4,JPY,XGBoost,10,"{""max_depth"": 3}",0.1998705979454594
+Case4,JPY,XGBoost,10,"{""max_depth"": 6}",0.19947195300325604
+Case4,JPY,ANN,10,"{""hidden"": [64, 32]}",0.1927106775970555
+Case4,JPY,ANN,20,"{""hidden"": [64, 32]}",0.19632872693516928
+Case4,JPY,ANN,30,"{""hidden"": [64, 32]}",0.19981644861866885
+Case4,JPY,ANN,60,"{""hidden"": [64, 32]}",0.20915012940502423
+Case4,JPY,ANN,10,"{""hidden"": [32, 16]}",0.19701726808360692
+Case4,JPY,ANN,10,"{""hidden"": [128, 64]}",0.18790489428755464
+Case4,JPY,KAN,10,"{""hidden"": [16]}",0.18940771427467193
+Case4,JPY,KAN,20,"{""hidden"": [16]}",0.1899800501834325
+Case4,JPY,KAN,30,"{""hidden"": [16]}",0.1923146226896546
+Case4,JPY,KAN,60,"{""hidden"": [16]}",0.20182123253874726
+Case4,JPY,KAN,10,"{""hidden"": [8]}",0.19196710524799945
+Case4,JPY,KAN,10,"{""hidden"": [32]}",0.18694784326274697
+Case4,JPY,Mamba-2,10,"{""d_model"": 32}",0.18395326644381277
+Case4,JPY,Mamba-2,20,"{""d_model"": 32}",0.18319264387465028
+Case4,JPY,Mamba-2,30,"{""d_model"": 32}",0.18368250215607104
+Case4,JPY,Mamba-2,60,"{""d_model"": 32}",0.18298356898997117
+Case4,JPY,Mamba-2,60,"{""d_model"": 16}",0.18466731563252628
+Case4,JPY,Mamba-2,60,"{""d_model"": 64}",0.18464953633816109
+Case4,JPY,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",0.244233793346807
+Case4,JPY,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",0.24403972597896673
+Case4,JPY,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",0.24420131925184874
+Case4,JPY,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",0.24185016703460638
+Case4,JPY,Mamba-2+KAN,60,"{""scales"": [1]}",0.20240438063571906
+Case4,EUR,XGBoost,10,"{""max_depth"": 4}",19.354196487378942
+Case4,EUR,XGBoost,20,"{""max_depth"": 4}",19.10486489727157
+Case4,EUR,XGBoost,30,"{""max_depth"": 4}",20.02326056933087
+Case4,EUR,XGBoost,60,"{""max_depth"": 4}",19.969867160129898
+Case4,EUR,XGBoost,20,"{""max_depth"": 3}",19.42110036412497
+Case4,EUR,XGBoost,20,"{""max_depth"": 6}",18.785667605780084
+Case4,EUR,ANN,10,"{""hidden"": [64, 32]}",18.097970974291147
+Case4,EUR,ANN,20,"{""hidden"": [64, 32]}",18.483699366157442
+Case4,EUR,ANN,30,"{""hidden"": [64, 32]}",18.92779841521776
+Case4,EUR,ANN,60,"{""hidden"": [64, 32]}",18.968640887479875
+Case4,EUR,ANN,10,"{""hidden"": [32, 16]}",18.251305352109235
+Case4,EUR,ANN,10,"{""hidden"": [128, 64]}",17.873900244427585
+Case4,EUR,KAN,10,"{""hidden"": [16]}",18.190807007746674
+Case4,EUR,KAN,20,"{""hidden"": [16]}",18.732915733053893
+Case4,EUR,KAN,30,"{""hidden"": [16]}",19.031131998893137
+Case4,EUR,KAN,60,"{""hidden"": [16]}",21.57517943585561
+Case4,EUR,KAN,10,"{""hidden"": [8]}",18.315758168402557
+Case4,EUR,KAN,10,"{""hidden"": [32]}",18.6275765990484
+Case4,EUR,Mamba-2,10,"{""d_model"": 32}",17.79993196818266
+Case4,EUR,Mamba-2,20,"{""d_model"": 32}",17.581811452033534
+Case4,EUR,Mamba-2,30,"{""d_model"": 32}",17.64964917041307
+Case4,EUR,Mamba-2,60,"{""d_model"": 32}",17.793149894241616
+Case4,EUR,Mamba-2,20,"{""d_model"": 16}",17.613673043407157
+Case4,EUR,Mamba-2,20,"{""d_model"": 64}",17.699698186036784
+Case4,EUR,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",22.570415670228847
+Case4,EUR,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",21.977598035939163
+Case4,EUR,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",22.055509217014034
+Case4,EUR,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",21.697303337084406
+Case4,EUR,Mamba-2+KAN,60,"{""scales"": [1]}",18.688406768944738
+Case4,GBP,XGBoost,10,"{""max_depth"": 4}",23.306981376683783
+Case4,GBP,XGBoost,20,"{""max_depth"": 4}",23.186670445775718
+Case4,GBP,XGBoost,30,"{""max_depth"": 4}",24.214486786432392
+Case4,GBP,XGBoost,60,"{""max_depth"": 4}",23.876768828134832
+Case4,GBP,XGBoost,20,"{""max_depth"": 3}",23.14724236255601
+Case4,GBP,XGBoost,20,"{""max_depth"": 6}",23.215733784484158
+Case4,GBP,ANN,10,"{""hidden"": [64, 32]}",21.817891530243383
+Case4,GBP,ANN,20,"{""hidden"": [64, 32]}",21.81753844885018
+Case4,GBP,ANN,30,"{""hidden"": [64, 32]}",22.66101870310542
+Case4,GBP,ANN,60,"{""hidden"": [64, 32]}",24.50132135440736
+Case4,GBP,ANN,20,"{""hidden"": [32, 16]}",22.464920139839947
+Case4,GBP,ANN,20,"{""hidden"": [128, 64]}",21.57607930342385
+Case4,GBP,KAN,10,"{""hidden"": [16]}",21.477904488009777
+Case4,GBP,KAN,20,"{""hidden"": [16]}",21.791046328478387
+Case4,GBP,KAN,30,"{""hidden"": [16]}",22.205605733970746
+Case4,GBP,KAN,60,"{""hidden"": [16]}",24.19021691741424
+Case4,GBP,KAN,10,"{""hidden"": [8]}",21.573900701660843
+Case4,GBP,KAN,10,"{""hidden"": [32]}",21.249246861594404
+Case4,GBP,Mamba-2,10,"{""d_model"": 32}",20.94313773788437
+Case4,GBP,Mamba-2,20,"{""d_model"": 32}",20.73198489948983
+Case4,GBP,Mamba-2,30,"{""d_model"": 32}",20.836151174956548
+Case4,GBP,Mamba-2,60,"{""d_model"": 32}",20.95798840982232
+Case4,GBP,Mamba-2,20,"{""d_model"": 16}",20.426515856925008
+Case4,GBP,Mamba-2,20,"{""d_model"": 64}",20.729865666843494
+Case4,GBP,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",27.293624620540335
+Case4,GBP,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",26.38928305281027
+Case4,GBP,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",26.358369111270072
+Case4,GBP,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",25.871149067769426
+Case4,GBP,Mamba-2+KAN,60,"{""scales"": [1]}",22.656193566001704
+Case4,CHF,XGBoost,10,"{""max_depth"": 4}",17.24615666864853
+Case4,CHF,XGBoost,20,"{""max_depth"": 4}",17.1345606438898
+Case4,CHF,XGBoost,30,"{""max_depth"": 4}",17.341014189997924
+Case4,CHF,XGBoost,60,"{""max_depth"": 4}",17.2536649001278
+Case4,CHF,XGBoost,20,"{""max_depth"": 3}",17.244620970772413
+Case4,CHF,XGBoost,20,"{""max_depth"": 6}",17.30356301996115
+Case4,CHF,ANN,10,"{""hidden"": [64, 32]}",16.14579595914681
+Case4,CHF,ANN,20,"{""hidden"": [64, 32]}",16.490477699875992
+Case4,CHF,ANN,30,"{""hidden"": [64, 32]}",17.18941028468487
+Case4,CHF,ANN,60,"{""hidden"": [64, 32]}",17.38010929730795
+Case4,CHF,ANN,10,"{""hidden"": [32, 16]}",16.269507590048537
+Case4,CHF,ANN,10,"{""hidden"": [128, 64]}",15.801230224709387
+Case4,CHF,KAN,10,"{""hidden"": [16]}",16.154871260303874
+Case4,CHF,KAN,20,"{""hidden"": [16]}",16.78298215477335
+Case4,CHF,KAN,30,"{""hidden"": [16]}",17.12671587101361
+Case4,CHF,KAN,60,"{""hidden"": [16]}",17.930111829422437
+Case4,CHF,KAN,10,"{""hidden"": [8]}",16.272913732893713
+Case4,CHF,KAN,10,"{""hidden"": [32]}",16.15480157345075
+Case4,CHF,Mamba-2,10,"{""d_model"": 32}",16.006322779722442
+Case4,CHF,Mamba-2,20,"{""d_model"": 32}",15.850676395433338
+Case4,CHF,Mamba-2,30,"{""d_model"": 32}",15.68673947729756
+Case4,CHF,Mamba-2,60,"{""d_model"": 32}",15.479460762892286
+Case4,CHF,Mamba-2,60,"{""d_model"": 16}",15.994917537112322
+Case4,CHF,Mamba-2,60,"{""d_model"": 64}",15.718493148423972
+Case4,CHF,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",20.081879790869717
+Case4,CHF,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",19.8068310534247
+Case4,CHF,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",19.81213172550497
+Case4,CHF,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",19.986864765177327
+Case4,CHF,Mamba-2+KAN,20,"{""scales"": [1]}",16.939599216359753
+Case4,CAD,XGBoost,10,"{""max_depth"": 4}",13.452933803640034
+Case4,CAD,XGBoost,20,"{""max_depth"": 4}",13.630230138461231
+Case4,CAD,XGBoost,30,"{""max_depth"": 4}",13.683225318488864
+Case4,CAD,XGBoost,60,"{""max_depth"": 4}",13.83102608664583
+Case4,CAD,XGBoost,10,"{""max_depth"": 3}",13.408920328210243
+Case4,CAD,XGBoost,10,"{""max_depth"": 6}",13.547093974787517
+Case4,CAD,ANN,10,"{""hidden"": [64, 32]}",12.393430469836895
+Case4,CAD,ANN,20,"{""hidden"": [64, 32]}",12.910824433507393
+Case4,CAD,ANN,30,"{""hidden"": [64, 32]}",13.11861498912041
+Case4,CAD,ANN,60,"{""hidden"": [64, 32]}",14.087309505158109
+Case4,CAD,ANN,10,"{""hidden"": [32, 16]}",12.751450740817896
+Case4,CAD,ANN,10,"{""hidden"": [128, 64]}",12.040542030394153
+Case4,CAD,KAN,10,"{""hidden"": [16]}",12.398312186523428
+Case4,CAD,KAN,20,"{""hidden"": [16]}",12.525028839105445
+Case4,CAD,KAN,30,"{""hidden"": [16]}",12.958112519841515
+Case4,CAD,KAN,60,"{""hidden"": [16]}",13.975797906937121
+Case4,CAD,KAN,10,"{""hidden"": [8]}",12.56451654090986
+Case4,CAD,KAN,10,"{""hidden"": [32]}",12.385986043922811
+Case4,CAD,Mamba-2,10,"{""d_model"": 32}",12.02894590164151
+Case4,CAD,Mamba-2,20,"{""d_model"": 32}",11.664545252736831
+Case4,CAD,Mamba-2,30,"{""d_model"": 32}",11.762515823576956
+Case4,CAD,Mamba-2,60,"{""d_model"": 32}",11.756353098984347
+Case4,CAD,Mamba-2,20,"{""d_model"": 16}",11.942110683130515
+Case4,CAD,Mamba-2,20,"{""d_model"": 64}",12.006128126075822
+Case4,CAD,Mamba-2+KAN,10,"{""scales"": [5, 10, 20]}",15.339333301736145
+Case4,CAD,Mamba-2+KAN,20,"{""scales"": [5, 10, 20]}",15.342342701139211
+Case4,CAD,Mamba-2+KAN,30,"{""scales"": [5, 10, 20]}",15.442768584185686
+Case4,CAD,Mamba-2+KAN,60,"{""scales"": [5, 10, 20]}",15.503017208625328
+Case4,CAD,Mamba-2+KAN,10,"{""scales"": [1]}",12.992567752169991

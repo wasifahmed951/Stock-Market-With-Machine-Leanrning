@@ -1,0 +1,514 @@
+{
+ "Case1|USD/BDT|XGBoost": {
+  "window": 50,
+  "cfg": {
+   "max_depth": 3
+  },
+  "val_rmse": 1.0017282036297266
+ },
+ "Case1|USD/BDT|ANN": {
+  "window": 50,
+  "cfg": {
+   "hidden": [
+    32,
+    16
+   ]
+  },
+  "val_rmse": 1.2370959809990822
+ },
+ "Case1|USD/BDT|KAN": {
+  "window": 50,
+  "cfg": {
+   "hidden": [
+    32
+   ]
+  },
+  "val_rmse": 1.009115386447661
+ },
+ "Case1|USD/BDT|Mamba-2": {
+  "window": 50,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 0.9960819706112933
+ },
+ "Case1|USD/BDT|Mamba-2+KAN": {
+  "window": 50,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 0.9953884913427723
+ },
+ "Case2|IDR/USD|XGBoost": {
+  "window": 60,
+  "cfg": {
+   "max_depth": 6
+  },
+  "val_rmse": 48.6916660910848
+ },
+ "Case2|IDR/USD|ANN": {
+  "window": 60,
+  "cfg": {
+   "hidden": [
+    64,
+    32
+   ]
+  },
+  "val_rmse": 49.193585667617796
+ },
+ "Case2|IDR/USD|KAN": {
+  "window": 60,
+  "cfg": {
+   "hidden": [
+    32
+   ]
+  },
+  "val_rmse": 48.856409265109875
+ },
+ "Case2|IDR/USD|Mamba-2": {
+  "window": 60,
+  "cfg": {
+   "d_model": 64
+  },
+  "val_rmse": 47.90050514145449
+ },
+ "Case2|IDR/USD|Mamba-2+KAN": {
+  "window": 60,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 47.82117159063444
+ },
+ "Case3|USD|XGBoost": {
+  "window": 60,
+  "cfg": {
+   "max_depth": 4
+  },
+  "val_rmse": 0.0005399730126251857
+ },
+ "Case3|USD|ANN": {
+  "window": 60,
+  "cfg": {
+   "hidden": [
+    64,
+    32
+   ]
+  },
+  "val_rmse": 0.0005434120985053036
+ },
+ "Case3|USD|KAN": {
+  "window": 20,
+  "cfg": {
+   "hidden": [
+    32
+   ]
+  },
+  "val_rmse": 0.0005384043914374286
+ },
+ "Case3|USD|Mamba-2": {
+  "window": 30,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 0.0005430579703607854
+ },
+ "Case3|USD|Mamba-2+KAN": {
+  "window": 20,
+  "cfg": {
+   "scales": [
+    5,
+    10,
+    20
+   ]
+  },
+  "val_rmse": 0.0005343280476263071
+ },
+ "Case3|EUR|XGBoost": {
+  "window": 60,
+  "cfg": {
+   "max_depth": 4
+  },
+  "val_rmse": 0.000657566906401752
+ },
+ "Case3|EUR|ANN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    64,
+    32
+   ]
+  },
+  "val_rmse": 0.0006573245569156441
+ },
+ "Case3|EUR|KAN": {
+  "window": 20,
+  "cfg": {
+   "hidden": [
+    16
+   ]
+  },
+  "val_rmse": 0.0006582116374351627
+ },
+ "Case3|EUR|Mamba-2": {
+  "window": 30,
+  "cfg": {
+   "d_model": 64
+  },
+  "val_rmse": 0.0006580109756123548
+ },
+ "Case3|EUR|Mamba-2+KAN": {
+  "window": 10,
+  "cfg": {
+   "scales": [
+    5,
+    10,
+    20
+   ]
+  },
+  "val_rmse": 0.0006549199730071765
+ },
+ "Case3|JPY|XGBoost": {
+  "window": 10,
+  "cfg": {
+   "max_depth": 6
+  },
+  "val_rmse": 0.10012782256228807
+ },
+ "Case3|JPY|ANN": {
+  "window": 20,
+  "cfg": {
+   "hidden": [
+    64,
+    32
+   ]
+  },
+  "val_rmse": 0.10038809060506358
+ },
+ "Case3|JPY|KAN": {
+  "window": 30,
+  "cfg": {
+   "hidden": [
+    16
+   ]
+  },
+  "val_rmse": 0.10049780453266856
+ },
+ "Case3|JPY|Mamba-2": {
+  "window": 20,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 0.09866314718650315
+ },
+ "Case3|JPY|Mamba-2+KAN": {
+  "window": 10,
+  "cfg": {
+   "scales": [
+    5,
+    10,
+    20
+   ]
+  },
+  "val_rmse": 0.10033653077403858
+ },
+ "Case3|THB|XGBoost": {
+  "window": 10,
+  "cfg": {
+   "max_depth": 6
+  },
+  "val_rmse": 0.020190699048998846
+ },
+ "Case3|THB|ANN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    128,
+    64
+   ]
+  },
+  "val_rmse": 0.02015479620562413
+ },
+ "Case3|THB|KAN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    16
+   ]
+  },
+  "val_rmse": 0.020144081133206433
+ },
+ "Case3|THB|Mamba-2": {
+  "window": 60,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 0.020186711025672783
+ },
+ "Case3|THB|Mamba-2+KAN": {
+  "window": 60,
+  "cfg": {
+   "scales": [
+    5,
+    10,
+    20
+   ]
+  },
+  "val_rmse": 0.020122204213986895
+ },
+ "Case4|USD|XGBoost": {
+  "window": 10,
+  "cfg": {
+   "max_depth": 6
+  },
+  "val_rmse": 9.56459194682488
+ },
+ "Case4|USD|ANN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    64,
+    32
+   ]
+  },
+  "val_rmse": 9.068294556874967
+ },
+ "Case4|USD|KAN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    16
+   ]
+  },
+  "val_rmse": 8.943595424518046
+ },
+ "Case4|USD|Mamba-2": {
+  "window": 60,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 8.235506768277281
+ },
+ "Case4|USD|Mamba-2+KAN": {
+  "window": 30,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 9.185843840793554
+ },
+ "Case4|JPY|XGBoost": {
+  "window": 10,
+  "cfg": {
+   "max_depth": 4
+  },
+  "val_rmse": 0.19881894966021071
+ },
+ "Case4|JPY|ANN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    128,
+    64
+   ]
+  },
+  "val_rmse": 0.18790489428755464
+ },
+ "Case4|JPY|KAN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    32
+   ]
+  },
+  "val_rmse": 0.18694784326274697
+ },
+ "Case4|JPY|Mamba-2": {
+  "window": 60,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 0.18298356898997117
+ },
+ "Case4|JPY|Mamba-2+KAN": {
+  "window": 60,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 0.20240438063571906
+ },
+ "Case4|EUR|XGBoost": {
+  "window": 20,
+  "cfg": {
+   "max_depth": 6
+  },
+  "val_rmse": 18.785667605780084
+ },
+ "Case4|EUR|ANN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    128,
+    64
+   ]
+  },
+  "val_rmse": 17.873900244427585
+ },
+ "Case4|EUR|KAN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    16
+   ]
+  },
+  "val_rmse": 18.190807007746674
+ },
+ "Case4|EUR|Mamba-2": {
+  "window": 20,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 17.581811452033534
+ },
+ "Case4|EUR|Mamba-2+KAN": {
+  "window": 60,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 18.688406768944738
+ },
+ "Case4|GBP|XGBoost": {
+  "window": 20,
+  "cfg": {
+   "max_depth": 3
+  },
+  "val_rmse": 23.14724236255601
+ },
+ "Case4|GBP|ANN": {
+  "window": 20,
+  "cfg": {
+   "hidden": [
+    128,
+    64
+   ]
+  },
+  "val_rmse": 21.57607930342385
+ },
+ "Case4|GBP|KAN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    32
+   ]
+  },
+  "val_rmse": 21.249246861594404
+ },
+ "Case4|GBP|Mamba-2": {
+  "window": 20,
+  "cfg": {
+   "d_model": 16
+  },
+  "val_rmse": 20.426515856925008
+ },
+ "Case4|GBP|Mamba-2+KAN": {
+  "window": 60,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 22.656193566001704
+ },
+ "Case4|CHF|XGBoost": {
+  "window": 20,
+  "cfg": {
+   "max_depth": 4
+  },
+  "val_rmse": 17.1345606438898
+ },
+ "Case4|CHF|ANN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    128,
+    64
+   ]
+  },
+  "val_rmse": 15.801230224709387
+ },
+ "Case4|CHF|KAN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    32
+   ]
+  },
+  "val_rmse": 16.15480157345075
+ },
+ "Case4|CHF|Mamba-2": {
+  "window": 60,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 15.479460762892286
+ },
+ "Case4|CHF|Mamba-2+KAN": {
+  "window": 20,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 16.939599216359753
+ },
+ "Case4|CAD|XGBoost": {
+  "window": 10,
+  "cfg": {
+   "max_depth": 3
+  },
+  "val_rmse": 13.408920328210243
+ },
+ "Case4|CAD|ANN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    128,
+    64
+   ]
+  },
+  "val_rmse": 12.040542030394153
+ },
+ "Case4|CAD|KAN": {
+  "window": 10,
+  "cfg": {
+   "hidden": [
+    32
+   ]
+  },
+  "val_rmse": 12.385986043922811
+ },
+ "Case4|CAD|Mamba-2": {
+  "window": 20,
+  "cfg": {
+   "d_model": 32
+  },
+  "val_rmse": 11.664545252736831
+ },
+ "Case4|CAD|Mamba-2+KAN": {
+  "window": 10,
+  "cfg": {
+   "scales": [
+    1
+   ]
+  },
+  "val_rmse": 12.992567752169991
+ }
+}

@@ -1,0 +1,25 @@
+Benchmark,Model,Optimizer,RMSE_norm,Train time (s)
+Case1,KAN,adacubic,0.03691 ± 0.00043,1.928 ± 0.23
+Case1,KAN,adam,0.03769 ± 7.7e-05,0.7057 ± 0.017
+Case1,Mamba-2,adacubic,0.0367 ± 0.00024,20.57 ± 0.69
+Case1,Mamba-2,adam,0.03691 ± 0.00026,4.329 ± 0.15
+Case1,Mamba-2+KAN,adacubic,0.03603 ± 0.00032,13.54 ± 1.4
+Case1,Mamba-2+KAN,adam,0.03626 ± 0.00021,4.513 ± 0.47
+Case2,KAN,adacubic,0.00909 ± 0.00018,1.055 ± 0.071
+Case2,KAN,adam,0.008707 ± 2.3e-05,0.4013 ± 0.024
+Case2,Mamba-2,adacubic,0.00869 ± 8e-05,9.748 ± 2.2
+Case2,Mamba-2,adam,0.008622 ± 2.7e-05,2.272 ± 0.13
+Case2,Mamba-2+KAN,adacubic,0.008668 ± 5.7e-05,8.485 ± 2.3
+Case2,Mamba-2+KAN,adam,0.008644 ± 2.1e-05,1.828 ± 0.12
+Case3,KAN,adacubic,0.009147 ± 0.003,13.84 ± 2.7
+Case3,KAN,adam,0.009084 ± 0.003,5.367 ± 1.1
+Case3,Mamba-2,adacubic,0.009117 ± 0.003,107.5 ± 42
+Case3,Mamba-2,adam,0.009126 ± 0.003,18.08 ± 3.7
+Case3,Mamba-2+KAN,adacubic,0.009064 ± 0.003,82.7 ± 31
+Case3,Mamba-2+KAN,adam,0.009095 ± 0.0029,21.23 ± 3.8
+Case4,KAN,adacubic,0.001682 ± 0.00012,13.44 ± 3.9
+Case4,KAN,adam,0.001481 ± 0.0002,8.721 ± 2.8
+Case4,Mamba-2,adacubic,0.001502 ± 0.00021,98.06 ± 40
+Case4,Mamba-2,adam,0.00138 ± 0.0002,27.2 ± 7.7
+Case4,Mamba-2+KAN,adacubic,0.001773 ± 0.0002,59.39 ± 13
+Case4,Mamba-2+KAN,adam,0.001736 ± 0.00018,24.75 ± 8.2

@@ -1,0 +1,61 @@
+Benchmark,Series,Model,Skill train,Skill val,Skill test,Gap (train − test),Verdict
+Case1,USD/BDT,ANN,+9.0 ± 0.8 %,-22.2 ± 13.5 %,+6.6 ± 2.3 %,+2.4 pp,OK
+Case1,USD/BDT,KAN,+7.5 ± 0.3 %,-1.1 ± 0.5 %,+2.9 ± 0.1 %,+4.7 pp,OK
+Case1,USD/BDT,Mamba-2,+8.9 ± 2.5 %,+0.6 ± 0.2 %,+4.4 ± 0.7 %,+4.5 pp,OK
+Case1,USD/BDT,Mamba-2+KAN,+11.6 ± 2.4 %,+1.0 ± 0.5 %,+5.6 ± 1.2 %,+6.0 pp,OK
+Case1,USD/BDT,XGBoost,+4.9 ± 1.5 %,+0.2 ± 0.0 %,+1.5 ± 0.5 %,+3.5 pp,OK
+Case2,IDR/USD,ANN,+2.9 ± 0.1 %,+0.3 ± 0.1 %,-3.6 ± 2.6 %,+6.5 pp,OK
+Case2,IDR/USD,KAN,+3.7 ± 0.5 %,+0.8 ± 0.2 %,-1.7 ± 1.0 %,+5.4 pp,OK
+Case2,IDR/USD,Mamba-2,-0.5 ± 2.7 %,+2.2 ± 1.1 %,-1.0 ± 1.2 %,+0.4 pp,Underfit (≈ Naive)
+Case2,IDR/USD,Mamba-2+KAN,+0.7 ± 0.6 %,+1.8 ± 1.3 %,-0.3 ± 0.8 %,+1.0 pp,Underfit (≈ Naive)
+Case2,IDR/USD,XGBoost,+4.8 ± 2.3 %,+1.0 ± 0.2 %,-0.5 ± 0.4 %,+5.3 pp,OK
+Case3,EUR,ANN,+1.9 ± 1.0 %,+0.2 ± 0.0 %,-0.2 ± 0.2 %,+2.1 pp,Underfit (≈ Naive)
+Case3,EUR,KAN,+0.3 ± 0.3 %,-0.1 ± 0.3 %,+0.0 ± 0.1 %,+0.3 pp,Underfit (≈ Naive)
+Case3,EUR,Mamba-2,+0.5 ± 0.1 %,-0.2 ± 0.3 %,-0.1 ± 0.1 %,+0.6 pp,Underfit (≈ Naive)
+Case3,EUR,Mamba-2+KAN,+1.8 ± 1.8 %,+0.3 ± 0.3 %,-0.8 ± 0.6 %,+2.6 pp,Underfit (≈ Naive)
+Case3,EUR,XGBoost,+6.4 ± 1.1 %,+0.1 ± 0.0 %,+0.1 ± 0.0 %,+6.3 pp,OK
+Case3,JPY,ANN,+1.7 ± 1.8 %,+0.1 ± 0.2 %,-0.9 ± 0.6 %,+2.6 pp,Underfit (≈ Naive)
+Case3,JPY,KAN,+1.0 ± 0.2 %,+0.1 ± 0.1 %,-0.5 ± 0.2 %,+1.5 pp,Underfit (≈ Naive)
+Case3,JPY,Mamba-2,+2.3 ± 3.1 %,+0.8 ± 1.1 %,-1.0 ± 1.0 %,+3.4 pp,OK
+Case3,JPY,Mamba-2+KAN,+0.4 ± 0.2 %,+0.3 ± 0.1 %,-0.0 ± 0.2 %,+0.5 pp,Underfit (≈ Naive)
+Case3,JPY,XGBoost,+8.7 ± 6.0 %,+0.3 ± 0.2 %,-0.3 ± 0.4 %,+9.1 pp,OK
+Case3,THB,ANN,+0.8 ± 0.5 %,+0.3 ± 0.1 %,+0.2 ± 0.2 %,+0.6 pp,Underfit (≈ Naive)
+Case3,THB,KAN,+0.6 ± 0.4 %,+0.3 ± 0.0 %,+0.1 ± 0.1 %,+0.5 pp,Underfit (≈ Naive)
+Case3,THB,Mamba-2,+2.3 ± 2.0 %,+0.1 ± 0.3 %,-0.6 ± 0.1 %,+3.0 pp,OK
+Case3,THB,Mamba-2+KAN,+2.1 ± 1.9 %,+0.2 ± 0.2 %,-0.5 ± 0.5 %,+2.5 pp,OK
+Case3,THB,XGBoost,+3.6 ± 1.3 %,+0.0 ± 0.1 %,-0.1 ± 0.1 %,+3.6 pp,OK
+Case3,USD,ANN,+3.2 ± 1.8 %,+0.9 ± 0.3 %,-0.8 ± 0.4 %,+4.0 pp,OK
+Case3,USD,KAN,+3.7 ± 1.5 %,+1.0 ± 0.7 %,-0.5 ± 0.7 %,+4.2 pp,OK
+Case3,USD,Mamba-2,+0.5 ± 0.1 %,+0.3 ± 0.7 %,-0.3 ± 0.8 %,+0.8 pp,Underfit (≈ Naive)
+Case3,USD,Mamba-2+KAN,+3.8 ± 1.9 %,+1.6 ± 0.9 %,-1.5 ± 1.0 %,+5.3 pp,OK
+Case3,USD,XGBoost,+17.1 ± 2.0 %,+1.3 ± 0.3 %,-0.7 ± 0.8 %,+17.8 pp,Overfit
+Case4,CAD,ANN,+49.3 ± 1.6 %,+50.8 ± 0.5 %,+40.4 ± 0.6 %,+8.8 pp,OK
+Case4,CAD,KAN,+45.3 ± 0.4 %,+50.0 ± 0.3 %,+38.6 ± 0.3 %,+6.7 pp,OK
+Case4,CAD,Mamba-2,+49.6 ± 1.7 %,+52.1 ± 0.4 %,+41.4 ± 0.6 %,+8.2 pp,OK
+Case4,CAD,Mamba-2+KAN,+39.0 ± 7.5 %,+46.8 ± 1.0 %,+34.4 ± 0.8 %,+4.6 pp,OK
+Case4,CAD,XGBoost,+54.2 ± 1.1 %,+45.3 ± 0.3 %,+34.9 ± 0.1 %,+19.4 pp,Overfit
+Case4,CHF,ANN,+46.3 ± 1.0 %,+49.8 ± 0.2 %,+43.7 ± 0.4 %,+2.6 pp,OK
+Case4,CHF,KAN,+43.8 ± 0.5 %,+48.9 ± 0.1 %,+40.3 ± 0.2 %,+3.4 pp,OK
+Case4,CHF,Mamba-2,+45.2 ± 1.6 %,+50.7 ± 0.2 %,+42.0 ± 0.6 %,+3.2 pp,OK
+Case4,CHF,Mamba-2+KAN,+39.6 ± 2.0 %,+46.3 ± 0.2 %,+38.0 ± 1.3 %,+1.6 pp,OK
+Case4,CHF,XGBoost,+56.1 ± 2.5 %,+45.4 ± 0.2 %,+36.3 ± 0.5 %,+19.9 pp,Overfit
+Case4,EUR,ANN,+48.4 ± 0.8 %,+50.3 ± 0.3 %,+45.1 ± 0.2 %,+3.3 pp,OK
+Case4,EUR,KAN,+44.3 ± 0.1 %,+49.0 ± 0.1 %,+42.7 ± 0.2 %,+1.6 pp,OK
+Case4,EUR,Mamba-2,+49.5 ± 3.2 %,+50.9 ± 0.1 %,+45.5 ± 0.2 %,+3.9 pp,OK
+Case4,EUR,Mamba-2+KAN,+43.8 ± 1.3 %,+47.7 ± 0.1 %,+40.5 ± 0.5 %,+3.3 pp,OK
+Case4,EUR,XGBoost,+73.0 ± 1.5 %,+46.9 ± 0.5 %,+38.6 ± 0.4 %,+34.4 pp,Overfit
+Case4,GBP,ANN,+51.3 ± 0.6 %,+51.3 ± 0.3 %,+43.1 ± 0.3 %,+8.2 pp,OK
+Case4,GBP,KAN,+46.4 ± 0.6 %,+52.1 ± 0.2 %,+43.6 ± 0.3 %,+2.8 pp,OK
+Case4,GBP,Mamba-2,+47.6 ± 0.8 %,+54.0 ± 0.2 %,+46.6 ± 0.3 %,+1.0 pp,OK
+Case4,GBP,Mamba-2+KAN,+40.2 ± 4.0 %,+48.3 ± 0.9 %,+40.8 ± 0.5 %,-0.6 pp,OK
+Case4,GBP,XGBoost,+60.0 ± 3.7 %,+47.6 ± 0.4 %,+39.8 ± 0.1 %,+20.3 pp,Overfit
+Case4,JPY,ANN,+51.1 ± 0.7 %,+46.8 ± 0.2 %,+46.9 ± 0.3 %,+4.2 pp,OK
+Case4,JPY,KAN,+47.0 ± 0.4 %,+47.0 ± 0.1 %,+44.8 ± 0.3 %,+2.3 pp,OK
+Case4,JPY,Mamba-2,+50.7 ± 1.4 %,+48.1 ± 0.2 %,+47.6 ± 0.2 %,+3.1 pp,OK
+Case4,JPY,Mamba-2+KAN,+41.1 ± 4.5 %,+42.6 ± 0.7 %,+41.4 ± 0.3 %,-0.2 pp,OK
+Case4,JPY,XGBoost,+58.6 ± 0.5 %,+43.7 ± 0.0 %,+40.2 ± 0.3 %,+18.4 pp,Overfit
+Case4,USD,ANN,+49.8 ± 0.6 %,+55.8 ± 0.7 %,+53.4 ± 0.4 %,-3.6 pp,OK
+Case4,USD,KAN,+48.1 ± 0.2 %,+55.6 ± 0.1 %,+51.9 ± 0.3 %,-3.8 pp,OK
+Case4,USD,Mamba-2,+55.4 ± 0.3 %,+59.5 ± 0.3 %,+53.6 ± 0.7 %,+1.8 pp,OK
+Case4,USD,Mamba-2+KAN,+46.8 ± 1.0 %,+54.3 ± 0.2 %,+50.6 ± 0.4 %,-3.8 pp,OK
+Case4,USD,XGBoost,+64.6 ± 0.5 %,+52.4 ± 0.2 %,+43.7 ± 0.1 %,+20.8 pp,Overfit

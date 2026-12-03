@@ -1,0 +1,17 @@
+Benchmark,Model,small,medium,large,Reading
+Case1,ANN,0.9934,1.0,1.064,bigger is worse (large overfits)
+Case1,KAN,1.0003,1.0,0.9974,bigger is better (small underfits)
+Case1,Mamba-2,1.0009,1.0,1.0104,medium best
+Case1,XGBoost,0.9988,1.0,1.0004,bigger is worse (large overfits)
+Case2,ANN,1.006,1.0,1.0009,medium best
+Case2,KAN,1.0003,1.0,0.9974,bigger is better (small underfits)
+Case2,Mamba-2,1.0045,1.0,0.9827,bigger is better (small underfits)
+Case2,XGBoost,0.9983,1.0,0.9959,flat / mixed
+Case3,ANN,1.0029,1.0,1.0027,medium best
+Case3,KAN,1.0007,1.0,1.0003,medium best
+Case3,Mamba-2,1.01,1.0,1.0069,medium best
+Case3,XGBoost,1.001,1.0,1.0005,medium best
+Case4,ANN,1.0246,1.0,0.9877,bigger is better (small underfits)
+Case4,KAN,1.0101,1.0,1.0021,medium best
+Case4,Mamba-2,1.0337,1.0,1.0107,medium best
+Case4,XGBoost,1.0054,1.0,1.0005,medium best
